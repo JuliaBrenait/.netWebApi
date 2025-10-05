@@ -1,21 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\",
+  "WorkspaceRootPath": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|c:\\users\\jubsd\\onedrive\\documentos\\github\\filmesapi\\models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|solutionrelative:models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|c:\\users\\jubsd\\onedrive\\documentos\\github\\filmesapi\\controllers\\filmecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|c:\\users\\jubsd\\onedrive\\documentos\\github\\.netwebapi\\filmesapi\\controllers\\filmecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|solutionrelative:controllers\\filmecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|c:\\users\\jubsd\\onedrive\\documentos\\github\\filmesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|c:\\users\\jubsd\\onedrive\\documentos\\github\\.netwebapi\\filmesapi\\models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|solutionrelative:models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|c:\\users\\jubsd\\onedrive\\documentos\\github\\.netwebapi\\filmesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|c:\\users\\jubsd\\onedrive\\documentos\\github\\filmesapi\\filmesapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "AbsoluteMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|c:\\users\\jubsd\\onedrive\\documentos\\github\\.netwebapi\\filmesapi\\filmesapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
       "RelativeMoniker": "D:0:0:{392CCD0C-5DF4-42AB-AF49-47405CFB2C8A}|FilmesAPI.csproj|solutionrelative:filmesapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     }
   ],
@@ -26,17 +26,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Filme.cs",
-              "DocumentMoniker": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\Models\\Filme.cs",
+              "DocumentMoniker": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\Models\\Filme.cs",
               "RelativeDocumentMoniker": "Models\\Filme.cs",
-              "ToolTip": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\Models\\Filme.cs",
+              "ToolTip": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\Models\\Filme.cs",
               "RelativeToolTip": "Models\\Filme.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T21:54:16.857Z",
               "IsPinned": true,
@@ -44,13 +44,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "FilmeController.cs",
-              "DocumentMoniker": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\Controllers\\FilmeController.cs",
+              "DocumentMoniker": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\Controllers\\FilmeController.cs",
               "RelativeDocumentMoniker": "Controllers\\FilmeController.cs",
-              "ToolTip": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\Controllers\\FilmeController.cs",
+              "ToolTip": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\Controllers\\FilmeController.cs",
               "RelativeToolTip": "Controllers\\FilmeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T21:49:48.347Z",
               "EditorCaption": ""
@@ -59,22 +59,21 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T00:01:13.544Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T00:01:13.544Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "FilmesAPI.http",
-              "DocumentMoniker": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\FilmesAPI.http",
+              "DocumentMoniker": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\FilmesAPI.http",
               "RelativeDocumentMoniker": "FilmesAPI.http",
-              "ToolTip": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\FilmesAPI\\FilmesAPI.http",
+              "ToolTip": "C:\\Users\\jubsd\\OneDrive\\Documentos\\GitHub\\.netWebApi\\FilmesAPI\\FilmesAPI.http",
               "RelativeToolTip": "FilmesAPI.http",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
